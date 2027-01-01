@@ -1,0 +1,320 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.25) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: rgba(148, 163, 184, 0.28);
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(148, 163, 184, 0.45);
+  }
+}
+
+/* CodeMirror 6 layout & error gutter */
+.cm-editor {
+  height: 100% !important;
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace !important;
+  font-size: 13px !important;
+}
+
+.cm-editor.cm-focused {
+  outline: none !important;
+}
+
+.cm-scroller {
+  overflow: auto !important;
+  line-height: 1.58 !important;
+}
+
+.cm-gutter-lint {
+  width: 14px;
+}
+
+.cm-lint-marker-error {
+  filter: drop-shadow(0 0 2px rgba(239, 68, 68, 0.5));
+}
+
+/* =========================================================
+   Authentic Computer Modern / Jake-Style Resume Sheet Styles
+   ========================================================= */
+.resume-paper {
+  background: #ffffff;
+  color: #111827;
+  font-family: 'STIX Two Text', 'EB Garamond', 'Times New Roman', Georgia, serif;
+  line-height: 1.24;
+  font-size: 9.6pt;
+  box-shadow:
+    0 20px 40px -15px rgba(2, 6, 23, 0.45),
+    0 0 0 1px rgba(15, 23, 42, 0.08);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+.resume-paper-letter {
+  width: 816px;
+  min-height: 1056px;
+  padding: 40px 48px 36px 48px;
+}
+
+.resume-paper-a4 {
+  width: 794px;
+  min-height: 1123px;
+  padding: 40px 46px 36px 46px;
+}
+
+/* Subtle horizontal dashed page-break guide line */
+.resume-page-guide {
+  position: relative;
+}
+
+.resume-paper .tex-header {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.resume-paper .tex-name {
+  font-size: 21pt;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+  color: #0b1120;
+}
+
+.resume-paper .tex-sc {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.03em;
+}
+
+.resume-paper .tex-huge {
+  font-size: 21pt;
+}
+
+.resume-paper .tex-huge-sm {
+  font-size: 17pt;
+}
+
+.resume-paper .tex-large {
+  font-size: 13pt;
+}
+
+.resume-paper .tex-lg {
+  font-size: 11pt;
+}
+
+.resume-paper .tex-small {
+  font-size: 9pt;
+}
+
+.resume-paper .tex-contact {
+  font-size: 8.75pt;
+  color: #1f2937;
+  margin-top: 3px;
+  line-height: 1.35;
+}
+
+.resume-paper .tex-pipe {
+  margin: 0 4px;
+  color: #4b5563;
+}
+
+.resume-paper .tex-link {
+  color: #111827;
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(17, 24, 39, 0.25);
+}
+
+.resume-paper .tex-link:hover {
+  color: #0d9488;
+  border-bottom-color: #0d9488;
+}
+
+.resume-paper .tex-section {
+  font-size: 11.4pt;
+  font-weight: 600;
+  font-variant-caps: small-caps;
+  letter-spacing: 0.045em;
+  color: #0b1120;
+  margin: 11px 0 5px 0;
+  padding-bottom: 1.5px;
+  border-bottom: 0.9px solid #111827;
+  line-height: 1.15;
+}
+
+.resume-paper .tex-subsection {
+  font-size: 10pt;
+  font-weight: 700;
+  margin: 6px 0 2px 0;
+}
+
+.resume-paper .tex-subheading {
+  margin: 5px 0 2px 6px;
+}
+
+.resume-paper .tex-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.resume-paper .tex-sub-tl {
+  font-weight: 700;
+  font-size: 9.8pt;
+  color: #0b1120;
+}
+
+.resume-paper .tex-sub-tr {
+  font-size: 9.2pt;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.resume-paper .tex-sub-bl {
+  font-style: italic;
+  font-size: 8.95pt;
+  color: #1f2937;
+}
+
+.resume-paper .tex-sub-br {
+  font-style: italic;
+  font-size: 8.85pt;
+  color: #374151;
+  white-space: nowrap;
+}
+
+.resume-paper .tex-project {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 5px 0 2px 6px;
+  font-size: 9.25pt;
+}
+
+.resume-paper .tex-proj-r {
+  font-size: 8.95pt;
+  white-space: nowrap;
+  color: #1f2937;
+}
+
+.resume-paper .tex-bullets {
+  margin: 2px 0 5px 26px;
+  padding: 0;
+  list-style-type: disc;
+}
+
+.resume-paper .tex-bullets li {
+  font-size: 8.95pt;
+  line-height: 1.28;
+  margin-bottom: 2.2px;
+  color: #111827;
+}
+
+.resume-paper .tex-ordered {
+  margin: 2px 0 5px 26px;
+  padding: 0;
+  list-style-type: decimal;
+}
+
+.resume-paper .tex-ordered li {
+  font-size: 8.95pt;
+  line-height: 1.28;
+  margin-bottom: 2px;
+}
+
+.resume-paper .tex-skills {
+  margin: 3px 0 4px 6px;
+}
+
+.resume-paper .tex-skill-line {
+  font-size: 9pt;
+  line-height: 1.32;
+  margin-bottom: 1.5px;
+}
+
+.resume-paper .tex-para {
+  font-size: 9.15pt;
+  line-height: 1.32;
+  margin: 3px 0 5px 0;
+}
+
+.resume-paper .tex-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 3px 0;
+  font-size: 9.1pt;
+}
+
+.resume-paper .tex-table td {
+  padding: 1px 0;
+}
+
+.resume-paper .tex-math-display {
+  margin: 8px 0;
+  text-align: center;
+}
+
+.resume-paper .tex-tt {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 8.2pt;
+}
+
+.resume-paper .tex-cite {
+  color: #0f766e;
+  font-size: 8.5pt;
+}
+
+.resume-paper .tex-missing-img {
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px dashed #ef4444;
+  color: #dc2626;
+  font-size: 7.5pt;
+  font-family: 'Inter', sans-serif;
+}
+
+/* KaTeX scaling inside compact resume sheets */
+.resume-paper .katex {
+  font-size: 0.96em;
+}
+
+/* Clean print fallback */
+@media print {
+  body {
+    background: white !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .resume-paper {
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 0.4in 0.5in !important;
+    width: auto !important;
+    min-height: auto !important;
+  }
+}
